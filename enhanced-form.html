@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>week 2 assignment</title>
+</head>
+<body>
+  <header>
+
+
+    <h1>Enhanced Form</h1>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="enhanced-form.html">Enhanced Form</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+
+    <h2>Welcome to the Enhanced Form Page</h2>
+    <p>This page demonstrates an enhanced form with various input types and a video section.</p>
+    <form action="/submit" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="0" max="120">
+    <br><br>
+    <button>submit</button>
+    
+    </form>
+  </section>
+  <main>
+
+    <h2>Form Submission Results</h2>
+    <p>Below are the results of the form submission:</p>
+    <table border="1">
+
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>John Doe</td>
+        <td>j@mobile.com</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Jane Smith</td>
+        <td> smith.@humail.com</td>
+        <td>25</td>
+        </table>
+
+  </main>
+    
+        <h2>Favourite Video</h2>
+
+        <video width="640" height="360" controls>
+      <source src="https://youtu.be/4ZhITWHsaro" type="video/mp4">
+      <source src="https://youtu.be/4ZhITWHsaro" type="video/webm">
+      <source src="https://youtu.be/4ZhITWHsaro" type="video/ogg">
+      
+        Your browser does not support the video tag.
+</video>
+
+    
+</body>
+</html>
